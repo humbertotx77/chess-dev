@@ -2,7 +2,8 @@ import { useState, useEffect } from 'react';
 import './App.css';
 import Chessboard from './components/Chessboard';
 import GameInfo from './components/GameInfo';
-import { Chess } from 'chess.js/dist/esm/chess';
+import { Chess } from 'chess.js';
+
 import { initializePieces } from './utils/initPieces';
 
 function App() {
